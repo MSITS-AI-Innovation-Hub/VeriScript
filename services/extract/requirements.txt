@@ -1,0 +1,4 @@
+pdf2image
+pypdf
+pillow
+boto3
